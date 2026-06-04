@@ -1,0 +1,4 @@
+/* Gourmet Design System variables are fully defined in globals.css using Tailwind v4 @theme rules. */
+:root {
+  --color-brand: #ff6b35;
+}

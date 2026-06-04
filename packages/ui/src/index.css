@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap');
+
+@theme {
+  /* Color Canvas */
+  --color-bg: #131313;
+  --color-surface-low: #1c1b1b;
+  --color-surface-medium: #20201f;
+  --color-surface-high: #2a2a2a;
+  --color-surface-highest: #353535;
+  
+  /* Text */
+  --color-on-surface: #e5e2e1;
+  --color-on-surface-variant: #e1bfb5;
+  
+  /* Primary Action Spark (Orange) */
+  --color-primary: #ff6b35;
+  --color-primary-dim: #ffb59d;
+  --color-on-primary: #5d1900;
+  --color-primary-container: #ff6b35;
+  
+  /* Tertiary Progress Spark (Mint) */
+  --color-tertiary: #4ecdc4;
+  --color-tertiary-dim: #5dd9d0;
+  --color-on-tertiary: #003734;
+
+  /* Borders & Details */
+  --color-outline: #a98a80;
+  --color-outline-variant: #594139;
+  
+  /* Fonts */
+  --font-display: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-bg);
+  color: var(--color-on-surface);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}

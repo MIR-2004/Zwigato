@@ -1,0 +1,21 @@
+{
+  "name": "food-delivery-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium Gourmet Motion Delivery App - MERN Monorepo",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "packageManager": "npm@11.12.1",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "start": "turbo run start",
+    "seed": "npm run seed --workspace=apps/server"
+  },
+  "devDependencies": {
+    "turbo": "^2.9.15"
+  }
+}
